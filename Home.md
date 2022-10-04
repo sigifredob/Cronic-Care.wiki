@@ -1,4 +1,8 @@
-Welcome to the Cronic-Care wiki!
+Bienvenido a Cronic-Care wiki!
 
-Ir a página 1 https://github.com/sigifredob/Cronic-Care/wiki/pagina-1
-
+Las funcionalidades del sistema son:
+1. Registrarse
+2. Iniciar sesión
+3. Pacientes
+4. Profesional de la salud
+5. Administrativos
