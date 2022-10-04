@@ -6,3 +6,4 @@ Las funcionalidades del sistema son:
 1. Pacientes
 1. Profesional de la salud
 1. Administrativos
+1. [Ejemplo de diagrama marmaid.js](https://github.com/sigifredob/Cronic-Care/wiki/Dialogo-en-Cronic-Care)
